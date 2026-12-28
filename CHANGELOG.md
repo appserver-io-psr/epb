@@ -1,3 +1,16 @@
+# Version 8.0.0
+
+## Bugfixes
+
+* None
+
+## Features
+
+* Compatibility with PHP 8 (requires at least 8.2)
+* Declare nullable parameters explicitly
+* Implement __serialize() and __unserialize() besides \Serializable
+* Switch unit tests to PHPUnit 10.5
+
 # Version 7.0.0
 
 ## Bugfixes

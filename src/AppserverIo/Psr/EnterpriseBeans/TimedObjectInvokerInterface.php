@@ -48,7 +48,7 @@ interface TimedObjectInvokerInterface
      *
      * @return void
      */
-    public function callTimeout(TimerInterface $timer, MethodInterface $timeoutMethod = null);
+    public function callTimeout(TimerInterface $timer, ?MethodInterface $timeoutMethod = null);
 
     /**
      * Returns the timeout methods.

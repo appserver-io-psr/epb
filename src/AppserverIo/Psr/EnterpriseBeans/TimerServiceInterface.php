@@ -62,7 +62,7 @@ interface TimerServiceInterface
      * @return \AppserverIo\Psr\EnterpriseBeans\TimerInterface The newly created Timer.
      * @throws \AppserverIo\Psr\EnterpriseBeans\EnterpriseBeansException If this method could not complete due to a system-level failure.
      */
-    public function createCalendarTimer(ScheduleExpression $schedule, \Serializable $info = null, $persistent = true, MethodInterface $timeoutMethod = null);
+    public function createCalendarTimer(ScheduleExpression $schedule, ?\Serializable $info = null, $persistent = true, ?MethodInterface $timeoutMethod = null);
 
     /**
      * Create an interval timer whose first expiration occurs at a given point in time and
@@ -79,7 +79,7 @@ interface TimerServiceInterface
      * @return \AppserverIo\Psr\EnterpriseBeans\TimerInterface The newly created Timer
      * @throws \AppserverIo\Psr\EnterpriseBeans\EnterpriseBeansException If this method could not complete due to a system-level failure
      **/
-    public function createIntervalTimer($initialExpiration, $intervalDuration, \Serializable $info = null, $persistent = true);
+    public function createIntervalTimer($initialExpiration, $intervalDuration, ?\Serializable $info = null, $persistent = true);
 
     /**
      * Create a single-action timer that expires after a specified duration.
@@ -91,7 +91,7 @@ interface TimerServiceInterface
      * @return \AppserverIo\Psr\EnterpriseBeans\TimerInterface The newly created Timer.
      * @throws \AppserverIo\Psr\EnterpriseBeans\EnterpriseBeansException If this method could not complete due to a system-level failure.
      **/
-    public function createSingleActionTimer($duration, \Serializable $info = null, $persistent = true);
+    public function createSingleActionTimer($duration, ?\Serializable $info = null, $persistent = true);
 
     /**
      * Get all the active timers associated with this bean.
