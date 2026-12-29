@@ -4,13 +4,13 @@
     "homepage": "https://github.com/appserver-io-psr/epb",
     "license": "OSL-3.0",
     "require": {
-        "php": ">=5.5.0",
-        "appserver-io/lang": "~3.0",
-        "appserver-io/storage": "~2.0",
-        "appserver-io-psr/application": "~1.0"
+        "php": ">=8.2",
+        "appserver-io/lang": "^6.0",
+        "appserver-io/storage": "^3.0",
+        "appserver-io-psr/application": "^2.0"
     },
     "require-dev": {
-        "appserver-io/build": "~1.0"
+        "phpunit/phpunit": "^10.5"
     },
     "autoload": {
         "psr-0": {

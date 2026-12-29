@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\EnterpriseBeans;
  * @link      https://github.com/appserver-io-psr/epb
  * @link      http://www.appserver.io
  */
-class ScheduleExpressionTest extends \PHPUnit_Framework_TestCase
+class ScheduleExpressionTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -43,9 +43,9 @@ class ScheduleExpressionTest extends \PHPUnit_Framework_TestCase
      * Initializes the schedule expression instance we want to test.
      *
      * @return void
-     * @see \PHPUnit_Framework_TestCase::setUp()
+     * @see \PHPUnit\Framework\TestCase::setUp()
      */
-    protected function setUp()
+    protected function setUp(): void
     {
         $this->scheduleExpression = new ScheduleExpression();
     }

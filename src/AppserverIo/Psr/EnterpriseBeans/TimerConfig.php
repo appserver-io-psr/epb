@@ -58,7 +58,7 @@ class TimerConfig
      * @param \Serializable $info       The info object
      * @param boolean       $persistent The persistence flag
      */
-    public function __construct(\Serializable $info = null, $persistent = true)
+    public function __construct(?\Serializable $info = null, $persistent = true)
     {
         $this->info = $info;
         $this->persistent = $persistent;
